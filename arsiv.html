@@ -21,14 +21,14 @@
 
   <style>
     :root {
-      --cream: #f8eee9;
-      --cream-2: #fff8f5;
-      --pink: #eaa2b1;
-      --pink-strong: #d96f88;
-      --coral: #ee9a83;
-      --lavender: #b9a5d8;
-      --wine: #482634;
-      --dark: #292329;
+      --cream: #e9dfd0;
+      --cream-2: #f7f2e9;
+      --pink: #d9b9ad;
+      --pink-strong: #a77b68;
+      --coral: #b98b70;
+      --lavender: #c7b9a5;
+      --wine: #4b3428;
+      --dark: #302820;
       --white: #ffffff;
     }
 
@@ -47,12 +47,12 @@
       background:
         radial-gradient(
           circle at 10% 10%,
-          rgba(234, 162, 177, 0.18),
+          rgba(217, 185, 173, 0.22),
           transparent 28%
         ),
         radial-gradient(
           circle at 90% 30%,
-          rgba(185, 165, 216, 0.16),
+          rgba(199, 185, 165, 0.20),
           transparent 28%
         ),
         var(--cream);
@@ -74,8 +74,8 @@
       z-index: 100;
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
-      background: rgba(248, 238, 233, 0.82);
-      border-bottom: 1px solid rgba(72, 38, 52, 0.08);
+      background: rgba(247, 242, 233, 0.88);
+      border-bottom: 1px solid rgba(75, 52, 40, 0.08);
     }
 
     .nav {
@@ -162,7 +162,7 @@
       margin: auto;
       font-size: 15px;
       line-height: 1.8;
-      color: rgba(41, 35, 41, 0.72);
+      color: rgba(48, 40, 32, 0.72);
     }
 
     /* ARCHIVE */
@@ -185,9 +185,9 @@
     .cover-wrap {
       position: relative;
       background: var(--cream-2);
-      border-radius: 28px;
+      border-radius: 6px;
       padding: 16px;
-      box-shadow: 0 25px 60px rgba(72, 38, 52, 0.10);
+      box-shadow: 0 25px 60px rgba(75, 52, 40, 0.10);
       overflow: hidden;
       transition:
         transform 0.35s ease,
@@ -196,13 +196,13 @@
 
     .issue:hover .cover-wrap {
       transform: translateY(-7px);
-      box-shadow: 0 32px 70px rgba(72, 38, 52, 0.16);
+      box-shadow: 0 32px 70px rgba(75, 52, 40, 0.16);
     }
 
     .cover-wrap img {
       width: 100%;
       display: block;
-      border-radius: 18px;
+      border-radius: 3px;
     }
 
     .issue-info {
@@ -228,7 +228,7 @@
     .issue-description {
       font-size: 14px;
       line-height: 1.7;
-      color: rgba(41, 35, 41, 0.68);
+      color: rgba(48, 40, 32, 0.68);
       max-width: 460px;
       margin-bottom: 20px;
     }
@@ -239,7 +239,7 @@
       justify-content: center;
       min-width: 115px;
       padding: 12px 20px;
-      border-radius: 999px;
+      border-radius: 3px;
       background: var(--wine);
       color: white;
       font-size: 11px;
@@ -261,16 +261,16 @@
       width: min(1080px, calc(100% - 40px));
       margin: 0 auto 100px;
       padding: 65px 55px;
-      border-radius: 32px;
+      border-radius: 6px;
       background:
         linear-gradient(
           135deg,
-          rgba(255,255,255,0.68),
-          rgba(234,162,177,0.20)
+          rgba(255,252,247,0.72),
+          rgba(217,185,173,0.22)
         );
-      border: 1px solid rgba(72, 38, 52, 0.08);
+      border: 1px solid rgba(75, 52, 40, 0.08);
       text-align: center;
-      box-shadow: 0 25px 70px rgba(72, 38, 52, 0.07);
+      box-shadow: 0 25px 70px rgba(75, 52, 40, 0.07);
     }
 
     .newsletter-eyebrow {
@@ -294,7 +294,7 @@
       margin: 0 auto 25px;
       font-size: 14px;
       line-height: 1.7;
-      color: rgba(41, 35, 41, 0.7);
+      color: rgba(48, 40, 32, 0.7);
     }
 
     /*
@@ -312,7 +312,7 @@
       width: 100%;
       min-height: 280px;
       border: 0;
-      border-radius: 20px;
+      border-radius: 4px;
     }
 
     /* FOOTER */
@@ -320,10 +320,10 @@
     footer {
       padding: 40px 20px;
       text-align: center;
-      border-top: 1px solid rgba(72, 38, 52, 0.08);
+      border-top: 1px solid rgba(75, 52, 40, 0.08);
       font-size: 11px;
       letter-spacing: 0.08em;
-      color: rgba(41, 35, 41, 0.55);
+      color: rgba(48, 40, 32, 0.55);
     }
 
     /* MOBILE */
@@ -373,11 +373,11 @@
 
       .cover-wrap {
         padding: 10px;
-        border-radius: 20px;
+        border-radius: 4px;
       }
 
       .cover-wrap img {
-        border-radius: 13px;
+        border-radius: 3px;
       }
 
       .issue-title {
@@ -430,6 +430,47 @@
     <section class="archive">
 
       <div class="archive-grid">
+
+
+        <!-- SAYI 04 -->
+
+        <article class="issue">
+
+          <a
+            href="reader.html?pdf=dergi/04-aralik.pdf"
+            class="cover-wrap"
+          >
+            <img
+              src="images/04-aralik-kapak.jpg"
+              alt="DEJAVU Sayı 04 Aralık 2026 kapağı"
+            >
+          </a>
+
+          <div class="issue-info">
+
+            <div class="issue-number">
+              DEJAVU · SAYI 04
+            </div>
+
+            <h2 class="issue-title">
+              04 ARALIK 2026
+            </h2>
+
+            <p class="issue-description">
+              Yılın son sayısı. Kışın zarafeti, yeni yıl heyecanı,
+              güzellik notları ve şehir hayatından ilham veren hikâyeler.
+            </p>
+
+            <a
+              href="reader.html?pdf=dergi/04-aralik.pdf"
+              class="read-button"
+            >
+              OKU
+            </a>
+
+          </div>
+
+        </article>
 
 
         <!-- SAYI 02 -->
